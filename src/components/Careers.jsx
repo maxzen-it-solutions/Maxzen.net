@@ -1,7 +1,7 @@
 import React from "react";
 import heroImg from "../assets/Career.jpg";
 
-export default function Career() {
+export default function Careers() {
   return (
     <>
       {/* ================= HERO SECTION ================= */}

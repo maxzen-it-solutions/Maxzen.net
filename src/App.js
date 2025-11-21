@@ -32,7 +32,7 @@ import Blogs from "./components/pages/Blogs";
 import MediaRoom from "./components/pages/MediaRoom";
 
 // Careers
-import Career from "./components/Career";
+import Careers from "./components/Careers";
 
 // CONNECT PAGE
 import Connect from "./components/Connect";
@@ -75,7 +75,8 @@ function App() {
           <Route path="/contact" element={<Contact />} />
           <Route path="/connect" element={<Connect />} />
           <Route path="/privacy-policy" element={<PrivacyPolicy />} />
-          <Route path="/career" element={<Career />} />
+          <Route path="/careers" element={<Careers />} />
+
 
           {/* ================= RESOURCES ================= */}
           <Route path="/resources/blogs" element={<Blogs />} />

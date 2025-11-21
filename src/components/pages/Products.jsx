@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import backgroundImg from "../../assets/products.jpg";
 import PD_Infographic from "../../assets/PD_Infographic.png";
 
@@ -159,13 +160,16 @@ export default function Products() {
 
             {/* RIGHT BUTTON */}
             <div className="mt-10 md:mt-0">
-            <button
-                className="px-10 py-4 rounded-full bg-white shadow-sm text-gray-700 
-                font-medium tracking-wide border border-gray-200 hover:shadow-md 
-                transition duration-300"
-            >
-                APPLY TO FIND
-            </button>
+              <Link to="/careers">
+                <button
+                  className="px-10 py-4 rounded-full bg-white shadow-sm text-gray-700 
+                  font-medium tracking-wide border border-gray-200 hover:shadow-md 
+                  transition duration-300"
+                >
+                  APPLY TO FIND
+                </button>
+              </Link>
+
             </div>
 
         </div>

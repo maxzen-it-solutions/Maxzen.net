@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import telecomImg from "../../assets/Telecom.jpg";
 
 export default function Telecom() {
@@ -75,9 +76,16 @@ export default function Telecom() {
 
           {/* RIGHT SIDE BUTTON */}
           <div>
-            <button className="bg-white text-[#1A1A1A] px-12 py-4 rounded-full text-sm font-medium shadow hover:shadow-lg hover:bg-gray-100 transition">
-              APPLY TO FIND
-            </button>
+            <Link to="/careers">
+              <button
+                className="px-10 py-4 rounded-full bg-white shadow-sm text-gray-700 
+                font-medium tracking-wide border border-gray-200 hover:shadow-md 
+                transition duration-300"
+              >
+                APPLY TO FIND
+              </button>
+            </Link>
+
           </div>
 
         </div>

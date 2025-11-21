@@ -106,7 +106,7 @@ export default function Header() {
               RESOURCES
             </NavLink>
 
-            <NavLink to="/career"
+            <NavLink to="/careers"
             className={
                 location.pathname.startsWith("/careers")
                   ? "text-blue-400 border-b-2 border-blue-500 pb-1"
